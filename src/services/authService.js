@@ -1,4 +1,4 @@
-import client from "@/config/axios-client";
+import client from "./mockApi";
 import useUserStore from "@/store/useUserStore";
 
 export const authService = {

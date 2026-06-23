@@ -1,4 +1,4 @@
-import apiClient from "./apiClient";
+import apiClient from "./mockApi";
 
 export const studentService = {
   // --- CONTACT & EVENTS ---

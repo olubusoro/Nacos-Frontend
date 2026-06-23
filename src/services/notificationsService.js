@@ -1,4 +1,4 @@
-import client from "@/config/axios-client";
+import client from "./mockApi";
 
 export const getNotificationsData = async () => {
   const { data } = await client.get("/notifications");

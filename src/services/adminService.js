@@ -1,4 +1,4 @@
-import client from "../config/axios-client";
+import client from "./mockApi";
 
 export const adminService = {
   getDashboard: async () => {

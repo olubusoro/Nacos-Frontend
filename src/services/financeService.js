@@ -1,4 +1,4 @@
-import client from "../config/axios-client";
+import client from "./mockApi";
 
 /**
  * Finance Service - Student Payment and Receipt

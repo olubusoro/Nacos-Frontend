@@ -1,4 +1,4 @@
-import client from "../config/axios-client";
+import client from "./mockApi";
 
 /**
  * SIWES Service - Student SIWES Opportunities List

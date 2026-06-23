@@ -1,4 +1,4 @@
-import client from "@/config/axios-client";
+import client from "./mockApi";
 
 export const getPortfolioData = async () => {
   const { data } = await client.get("/portfolio/me");
